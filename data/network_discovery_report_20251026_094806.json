@@ -1,0 +1,411 @@
+{
+    "discovery_timestamp": "2025-10-26T09:48:06.693030",
+    "total_devices": 12,
+    "network_statistics": {
+        "total_devices": 12,
+        "device_types": {
+            "web_server": 8,
+            "server": 4
+        },
+        "operating_systems": {
+            "Linux": 8,
+            "Linux/Unix": 4
+        },
+        "security_distribution": {
+            "LOW": 12,
+            "MEDIUM": 0,
+            "HIGH": 0,
+            "CRITICAL": 0
+        },
+        "network_roles": {
+            "Server": 8,
+            "Unknown": 4
+        },
+        "vendors": {
+            "Unknown Vendor": 12
+        }
+    },
+    "devices": {
+        "192.168.1.10": {
+            "ip_address": "192.168.1.10",
+            "mac_address": "Unknown",
+            "device_type": "web_server",
+            "operating_system": "Linux",
+            "device_name": "example.com",
+            "hostname": "example.com",
+            "active_services": [
+                80
+            ],
+            "open_ports": [
+                80
+            ],
+            "protocols": [
+                "TCP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.651039",
+            "first_seen": "2025-10-26T09:48:06.651039",
+            "packet_count": 1,
+            "bytes_transferred": 77,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 62
+        },
+        "192.168.1.11": {
+            "ip_address": "192.168.1.11",
+            "mac_address": "Unknown",
+            "device_type": "web_server",
+            "operating_system": "Linux",
+            "device_name": "example.com",
+            "hostname": "example.com",
+            "active_services": [
+                80
+            ],
+            "open_ports": [
+                80
+            ],
+            "protocols": [
+                "TCP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 77,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 62
+        },
+        "192.168.1.12": {
+            "ip_address": "192.168.1.12",
+            "mac_address": "Unknown",
+            "device_type": "web_server",
+            "operating_system": "Linux",
+            "device_name": "example.com",
+            "hostname": "example.com",
+            "active_services": [
+                80
+            ],
+            "open_ports": [
+                80
+            ],
+            "protocols": [
+                "TCP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 77,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 62
+        },
+        "192.168.1.13": {
+            "ip_address": "192.168.1.13",
+            "mac_address": "Unknown",
+            "device_type": "web_server",
+            "operating_system": "Linux",
+            "device_name": "example.com",
+            "hostname": "example.com",
+            "active_services": [
+                80
+            ],
+            "open_ports": [
+                80
+            ],
+            "protocols": [
+                "TCP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 77,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 62
+        },
+        "192.168.1.14": {
+            "ip_address": "192.168.1.14",
+            "mac_address": "Unknown",
+            "device_type": "web_server",
+            "operating_system": "Linux",
+            "device_name": "example.com",
+            "hostname": "example.com",
+            "active_services": [
+                80
+            ],
+            "open_ports": [
+                80
+            ],
+            "protocols": [
+                "TCP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 77,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 62
+        },
+        "192.168.1.20": {
+            "ip_address": "192.168.1.20",
+            "mac_address": "Unknown",
+            "device_type": "web_server",
+            "operating_system": "Linux",
+            "device_name": "WebServer-Linux",
+            "hostname": null,
+            "active_services": [
+                443
+            ],
+            "open_ports": [
+                443
+            ],
+            "protocols": [
+                "TCP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 66,
+            "security_score": 100,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 37
+        },
+        "192.168.1.21": {
+            "ip_address": "192.168.1.21",
+            "mac_address": "Unknown",
+            "device_type": "web_server",
+            "operating_system": "Linux",
+            "device_name": "WebServer-Linux",
+            "hostname": null,
+            "active_services": [
+                443
+            ],
+            "open_ports": [
+                443
+            ],
+            "protocols": [
+                "TCP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 66,
+            "security_score": 100,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 37
+        },
+        "192.168.1.22": {
+            "ip_address": "192.168.1.22",
+            "mac_address": "Unknown",
+            "device_type": "web_server",
+            "operating_system": "Linux",
+            "device_name": "WebServer-Linux",
+            "hostname": null,
+            "active_services": [
+                443
+            ],
+            "open_ports": [
+                443
+            ],
+            "protocols": [
+                "TCP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 66,
+            "security_score": 100,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 37
+        },
+        "192.168.1.30": {
+            "ip_address": "192.168.1.30",
+            "mac_address": "Unknown",
+            "device_type": "server",
+            "operating_system": "Linux/Unix",
+            "device_name": "Server-Linux/Unix",
+            "hostname": null,
+            "active_services": [
+                53
+            ],
+            "open_ports": [
+                53
+            ],
+            "protocols": [
+                "UDP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 58,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Unknown",
+            "user_agents": [],
+            "dns_queries": [
+                "example0.com."
+            ],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 47
+        },
+        "192.168.1.31": {
+            "ip_address": "192.168.1.31",
+            "mac_address": "Unknown",
+            "device_type": "server",
+            "operating_system": "Linux/Unix",
+            "device_name": "Server-Linux/Unix",
+            "hostname": null,
+            "active_services": [
+                53
+            ],
+            "open_ports": [
+                53
+            ],
+            "protocols": [
+                "UDP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 58,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Unknown",
+            "user_agents": [],
+            "dns_queries": [
+                "example1.com."
+            ],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 47
+        },
+        "192.168.1.32": {
+            "ip_address": "192.168.1.32",
+            "mac_address": "Unknown",
+            "device_type": "server",
+            "operating_system": "Linux/Unix",
+            "device_name": "Server-Linux/Unix",
+            "hostname": null,
+            "active_services": [
+                53
+            ],
+            "open_ports": [
+                53
+            ],
+            "protocols": [
+                "UDP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.652029",
+            "first_seen": "2025-10-26T09:48:06.652029",
+            "packet_count": 1,
+            "bytes_transferred": 58,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Unknown",
+            "user_agents": [],
+            "dns_queries": [
+                "example2.com."
+            ],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 47
+        },
+        "192.168.1.33": {
+            "ip_address": "192.168.1.33",
+            "mac_address": "Unknown",
+            "device_type": "server",
+            "operating_system": "Linux/Unix",
+            "device_name": "Server-Linux/Unix",
+            "hostname": null,
+            "active_services": [
+                53
+            ],
+            "open_ports": [
+                53
+            ],
+            "protocols": [
+                "UDP"
+            ],
+            "last_seen": "2025-10-26T09:48:06.653045",
+            "first_seen": "2025-10-26T09:48:06.653045",
+            "packet_count": 1,
+            "bytes_transferred": 58,
+            "security_score": 95,
+            "risk_level": "LOW",
+            "vendor": "Unknown Vendor",
+            "network_role": "Unknown",
+            "user_agents": [],
+            "dns_queries": [
+                "example3.com."
+            ],
+            "dhcp_info": {},
+            "avg_ttl": 64.0,
+            "confidence_score": 47
+        }
+    },
+    "discovery_metadata": {
+        "pcap_file": "D:\\Study\\honors\\VAPT_LAB\\data\\capture.pcap",
+        "analysis_methods": [
+            "packet_analysis",
+            "device_fingerprinting",
+            "service_detection"
+        ],
+        "confidence_metrics": {
+            "high_confidence": 0,
+            "medium_confidence": 5,
+            "low_confidence": 7
+        }
+    }
+}

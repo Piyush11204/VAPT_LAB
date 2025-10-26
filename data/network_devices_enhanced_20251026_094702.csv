@@ -1,0 +1,14 @@
+ip_address,device_name,hostname,device_type,operating_system,mac_address,vendor,network_role,security_score,risk_level,confidence_score,active_services,protocols,packet_count,bytes_transferred,avg_ttl,user_agents,dns_queries,first_seen,last_seen
+192.168.1.1,Router-Cisco,N/A,router,Linux,00:1a:2b:3c:4d:5e,"Cisco Systems, Inc.",Infrastructure,88,LOW,63,22; 80; 443; 8080,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.552368
+192.168.1.2,Switch-Cisco,N/A,switch,IOS,00:1a:2b:3c:4d:5f,"Cisco Systems, Inc.",Infrastructure,65,HIGH,61,23; 80; 443,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.10,PC-Windows10-10,N/A,workstation,Windows 10,00:1a:2b:3c:4d:60,"Cisco Systems, Inc.",Client,60,HIGH,63,135; 139; 445; 3389,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.11,PC-macOS-11,N/A,workstation,macOS,00:1a:2b:3c:4d:61,"Cisco Systems, Inc.",Client,80,MEDIUM,61,22; 5900; 548,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.12,PC-UbuntuLinux-12,N/A,workstation,Ubuntu Linux,00:1a:2b:3c:4d:62,"Cisco Systems, Inc.",Client,93,LOW,61,22; 631; 5353,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.20,WebServer-CentOS,N/A,web_server,CentOS Linux,00:1a:2b:3c:4d:70,"Cisco Systems, Inc.",Server,88,LOW,65,22; 80; 443; 8080; 9000,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.21,DbServer-Ubuntu,N/A,database_server,Ubuntu Server,00:1a:2b:3c:4d:71,"Cisco Systems, Inc.",Server,53,HIGH,63,22; 3306; 5432; 27017,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.22,MailServer-RHEL,N/A,mail_server,RHEL,00:1a:2b:3c:4d:72,"Cisco Systems, Inc.",Server,70,MEDIUM,67,22; 25; 110; 143; 993; 995,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.30,Printer-Cisco,N/A,printer,Embedded,00:1a:2b:3c:4d:80,"Cisco Systems, Inc.",IoT Device,62,HIGH,65,80; 443; 515; 631; 9100,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.31,Camera-Cisco,N/A,ip_camera,Embedded,00:1a:2b:3c:4d:81,"Cisco Systems, Inc.",IoT Device,57,HIGH,61,80; 554; 8080,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.32,SmartTV-Cisco,N/A,smart_tv,Android TV,00:1a:2b:3c:4d:82,"Cisco Systems, Inc.",IoT Device,82,MEDIUM,63,80; 8008; 8080; 8443,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.40,Phone-iOS-40,N/A,smartphone,iOS,00:1a:2b:3c:4d:90,"Cisco Systems, Inc.",Mobile Device,97,LOW,57,62078,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368
+192.168.1.41,Tablet-Android-41,N/A,tablet,Android,00:1a:2b:3c:4d:91,"Cisco Systems, Inc.",Mobile Device,85,LOW,57,5555,,0,0,0,,,2025-10-26T09:47:02.553368,2025-10-26T09:47:02.553368

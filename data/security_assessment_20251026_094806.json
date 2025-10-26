@@ -1,0 +1,16 @@
+{
+    "assessment_timestamp": "2025-10-26T09:48:06.714079",
+    "total_devices": 12,
+    "risk_summary": {
+        "LOW": 12,
+        "MEDIUM": 0,
+        "HIGH": 0,
+        "CRITICAL": 0
+    },
+    "critical_findings": [],
+    "network_insights": {
+        "total_services": 12,
+        "unique_vendors": 1,
+        "identified_devices": 12
+    }
+}

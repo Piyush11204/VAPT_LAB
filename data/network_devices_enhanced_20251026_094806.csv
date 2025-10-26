@@ -1,0 +1,13 @@
+ip_address,device_name,hostname,device_type,operating_system,mac_address,vendor,network_role,security_score,risk_level,confidence_score,active_services,protocols,packet_count,bytes_transferred,avg_ttl,user_agents,dns_queries,first_seen,last_seen
+192.168.1.10,example.com,example.com,web_server,Linux,Unknown,Unknown Vendor,Server,95,LOW,62,80,TCP,1,77,64.0,,,2025-10-26T09:48:06.651039,2025-10-26T09:48:06.651039
+192.168.1.11,example.com,example.com,web_server,Linux,Unknown,Unknown Vendor,Server,95,LOW,62,80,TCP,1,77,64.0,,,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.12,example.com,example.com,web_server,Linux,Unknown,Unknown Vendor,Server,95,LOW,62,80,TCP,1,77,64.0,,,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.13,example.com,example.com,web_server,Linux,Unknown,Unknown Vendor,Server,95,LOW,62,80,TCP,1,77,64.0,,,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.14,example.com,example.com,web_server,Linux,Unknown,Unknown Vendor,Server,95,LOW,62,80,TCP,1,77,64.0,,,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.20,WebServer-Linux,,web_server,Linux,Unknown,Unknown Vendor,Server,100,LOW,37,443,TCP,1,66,64.0,,,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.21,WebServer-Linux,,web_server,Linux,Unknown,Unknown Vendor,Server,100,LOW,37,443,TCP,1,66,64.0,,,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.22,WebServer-Linux,,web_server,Linux,Unknown,Unknown Vendor,Server,100,LOW,37,443,TCP,1,66,64.0,,,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.30,Server-Linux/Unix,,server,Linux/Unix,Unknown,Unknown Vendor,Unknown,95,LOW,47,53,UDP,1,58,64.0,,example0.com.,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.31,Server-Linux/Unix,,server,Linux/Unix,Unknown,Unknown Vendor,Unknown,95,LOW,47,53,UDP,1,58,64.0,,example1.com.,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.32,Server-Linux/Unix,,server,Linux/Unix,Unknown,Unknown Vendor,Unknown,95,LOW,47,53,UDP,1,58,64.0,,example2.com.,2025-10-26T09:48:06.652029,2025-10-26T09:48:06.652029
+192.168.1.33,Server-Linux/Unix,,server,Linux/Unix,Unknown,Unknown Vendor,Unknown,95,LOW,47,53,UDP,1,58,64.0,,example3.com.,2025-10-26T09:48:06.653045,2025-10-26T09:48:06.653045

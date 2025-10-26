@@ -1,0 +1,75 @@
+{
+    "assessment_timestamp": "2025-10-26T09:47:02.645908",
+    "total_devices": 13,
+    "risk_summary": {
+        "LOW": 5,
+        "MEDIUM": 3,
+        "HIGH": 5,
+        "CRITICAL": 0
+    },
+    "critical_findings": [
+        {
+            "ip": "192.168.1.2",
+            "device_name": "Switch-Cisco",
+            "risk_level": "HIGH",
+            "security_score": 65,
+            "critical_services": [
+                23
+            ],
+            "recommendations": [
+                "Replace Telnet with SSH"
+            ]
+        },
+        {
+            "ip": "192.168.1.10",
+            "device_name": "PC-Windows10-10",
+            "risk_level": "HIGH",
+            "security_score": 60,
+            "critical_services": [],
+            "recommendations": [
+                "Implement Network Level Authentication for RDP",
+                "Review SMB/NetBIOS configuration and access controls"
+            ]
+        },
+        {
+            "ip": "192.168.1.21",
+            "device_name": "DbServer-Ubuntu",
+            "risk_level": "HIGH",
+            "security_score": 53,
+            "critical_services": [
+                3306,
+                5432
+            ],
+            "recommendations": [
+                "Restrict database access to authorized networks only"
+            ]
+        },
+        {
+            "ip": "192.168.1.30",
+            "device_name": "Printer-Cisco",
+            "risk_level": "HIGH",
+            "security_score": 62,
+            "critical_services": [],
+            "recommendations": [
+                "Disable unnecessary network services",
+                "Check for firmware updates"
+            ]
+        },
+        {
+            "ip": "192.168.1.31",
+            "device_name": "Camera-Cisco",
+            "risk_level": "HIGH",
+            "security_score": 57,
+            "critical_services": [],
+            "recommendations": [
+                "Change default credentials and update firmware",
+                "Check for firmware updates"
+            ]
+        }
+    ],
+    "network_insights": {
+        "total_services": 46,
+        "unique_vendors": 1,
+        "identified_devices": 13
+    }
+}

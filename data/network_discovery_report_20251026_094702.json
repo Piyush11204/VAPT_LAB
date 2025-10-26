@@ -1,0 +1,495 @@
+{
+    "discovery_timestamp": "2025-10-26T09:47:02.615375",
+    "total_devices": 13,
+    "network_statistics": {
+        "total_devices": 13,
+        "device_types": {
+            "router": 1,
+            "switch": 1,
+            "workstation": 3,
+            "web_server": 1,
+            "database_server": 1,
+            "mail_server": 1,
+            "printer": 1,
+            "ip_camera": 1,
+            "smart_tv": 1,
+            "smartphone": 1,
+            "tablet": 1
+        },
+        "operating_systems": {
+            "Linux": 1,
+            "IOS": 1,
+            "Windows 10": 1,
+            "macOS": 1,
+            "Ubuntu Linux": 1,
+            "CentOS Linux": 1,
+            "Ubuntu Server": 1,
+            "RHEL": 1,
+            "Embedded": 2,
+            "Android TV": 1,
+            "iOS": 1,
+            "Android": 1
+        },
+        "security_distribution": {
+            "LOW": 5,
+            "MEDIUM": 3,
+            "HIGH": 5,
+            "CRITICAL": 0
+        },
+        "network_roles": {
+            "Infrastructure": 2,
+            "Client": 3,
+            "Server": 3,
+            "IoT Device": 3,
+            "Mobile Device": 2
+        },
+        "vendors": {
+            "Cisco Systems, Inc.": 13
+        }
+    },
+    "devices": {
+        "192.168.1.1": {
+            "ip_address": "192.168.1.1",
+            "mac_address": "00:1a:2b:3c:4d:5e",
+            "device_type": "router",
+            "operating_system": "Linux",
+            "device_name": "Router-Cisco",
+            "hostname": "N/A",
+            "active_services": [
+                22,
+                80,
+                443,
+                8080
+            ],
+            "open_ports": [
+                22,
+                80,
+                443,
+                8080
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.552368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 88,
+            "risk_level": "LOW",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Infrastructure",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 63
+        },
+        "192.168.1.2": {
+            "ip_address": "192.168.1.2",
+            "mac_address": "00:1a:2b:3c:4d:5f",
+            "device_type": "switch",
+            "operating_system": "IOS",
+            "device_name": "Switch-Cisco",
+            "hostname": "N/A",
+            "active_services": [
+                23,
+                80,
+                443
+            ],
+            "open_ports": [
+                23,
+                80,
+                443
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 65,
+            "risk_level": "HIGH",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Infrastructure",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 61
+        },
+        "192.168.1.10": {
+            "ip_address": "192.168.1.10",
+            "mac_address": "00:1a:2b:3c:4d:60",
+            "device_type": "workstation",
+            "operating_system": "Windows 10",
+            "device_name": "PC-Windows10-10",
+            "hostname": "N/A",
+            "active_services": [
+                135,
+                139,
+                445,
+                3389
+            ],
+            "open_ports": [
+                135,
+                139,
+                445,
+                3389
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 60,
+            "risk_level": "HIGH",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Client",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 63
+        },
+        "192.168.1.11": {
+            "ip_address": "192.168.1.11",
+            "mac_address": "00:1a:2b:3c:4d:61",
+            "device_type": "workstation",
+            "operating_system": "macOS",
+            "device_name": "PC-macOS-11",
+            "hostname": "N/A",
+            "active_services": [
+                22,
+                5900,
+                548
+            ],
+            "open_ports": [
+                22,
+                5900,
+                548
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 80,
+            "risk_level": "MEDIUM",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Client",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 61
+        },
+        "192.168.1.12": {
+            "ip_address": "192.168.1.12",
+            "mac_address": "00:1a:2b:3c:4d:62",
+            "device_type": "workstation",
+            "operating_system": "Ubuntu Linux",
+            "device_name": "PC-UbuntuLinux-12",
+            "hostname": "N/A",
+            "active_services": [
+                22,
+                631,
+                5353
+            ],
+            "open_ports": [
+                22,
+                631,
+                5353
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 93,
+            "risk_level": "LOW",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Client",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 61
+        },
+        "192.168.1.20": {
+            "ip_address": "192.168.1.20",
+            "mac_address": "00:1a:2b:3c:4d:70",
+            "device_type": "web_server",
+            "operating_system": "CentOS Linux",
+            "device_name": "WebServer-CentOS",
+            "hostname": "N/A",
+            "active_services": [
+                22,
+                80,
+                443,
+                8080,
+                9000
+            ],
+            "open_ports": [
+                22,
+                80,
+                443,
+                8080,
+                9000
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 88,
+            "risk_level": "LOW",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 65
+        },
+        "192.168.1.21": {
+            "ip_address": "192.168.1.21",
+            "mac_address": "00:1a:2b:3c:4d:71",
+            "device_type": "database_server",
+            "operating_system": "Ubuntu Server",
+            "device_name": "DbServer-Ubuntu",
+            "hostname": "N/A",
+            "active_services": [
+                22,
+                3306,
+                5432,
+                27017
+            ],
+            "open_ports": [
+                22,
+                3306,
+                5432,
+                27017
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 53,
+            "risk_level": "HIGH",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 63
+        },
+        "192.168.1.22": {
+            "ip_address": "192.168.1.22",
+            "mac_address": "00:1a:2b:3c:4d:72",
+            "device_type": "mail_server",
+            "operating_system": "RHEL",
+            "device_name": "MailServer-RHEL",
+            "hostname": "N/A",
+            "active_services": [
+                22,
+                25,
+                110,
+                143,
+                993,
+                995
+            ],
+            "open_ports": [
+                22,
+                25,
+                110,
+                143,
+                993,
+                995
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 70,
+            "risk_level": "MEDIUM",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Server",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 67
+        },
+        "192.168.1.30": {
+            "ip_address": "192.168.1.30",
+            "mac_address": "00:1a:2b:3c:4d:80",
+            "device_type": "printer",
+            "operating_system": "Embedded",
+            "device_name": "Printer-Cisco",
+            "hostname": "N/A",
+            "active_services": [
+                80,
+                443,
+                515,
+                631,
+                9100
+            ],
+            "open_ports": [
+                80,
+                443,
+                515,
+                631,
+                9100
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 62,
+            "risk_level": "HIGH",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "IoT Device",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 65
+        },
+        "192.168.1.31": {
+            "ip_address": "192.168.1.31",
+            "mac_address": "00:1a:2b:3c:4d:81",
+            "device_type": "ip_camera",
+            "operating_system": "Embedded",
+            "device_name": "Camera-Cisco",
+            "hostname": "N/A",
+            "active_services": [
+                80,
+                554,
+                8080
+            ],
+            "open_ports": [
+                80,
+                554,
+                8080
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 57,
+            "risk_level": "HIGH",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "IoT Device",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 61
+        },
+        "192.168.1.32": {
+            "ip_address": "192.168.1.32",
+            "mac_address": "00:1a:2b:3c:4d:82",
+            "device_type": "smart_tv",
+            "operating_system": "Android TV",
+            "device_name": "SmartTV-Cisco",
+            "hostname": "N/A",
+            "active_services": [
+                80,
+                8008,
+                8080,
+                8443
+            ],
+            "open_ports": [
+                80,
+                8008,
+                8080,
+                8443
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 82,
+            "risk_level": "MEDIUM",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "IoT Device",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 63
+        },
+        "192.168.1.40": {
+            "ip_address": "192.168.1.40",
+            "mac_address": "00:1a:2b:3c:4d:90",
+            "device_type": "smartphone",
+            "operating_system": "iOS",
+            "device_name": "Phone-iOS-40",
+            "hostname": "N/A",
+            "active_services": [
+                62078
+            ],
+            "open_ports": [
+                62078
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 97,
+            "risk_level": "LOW",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Mobile Device",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 57
+        },
+        "192.168.1.41": {
+            "ip_address": "192.168.1.41",
+            "mac_address": "00:1a:2b:3c:4d:91",
+            "device_type": "tablet",
+            "operating_system": "Android",
+            "device_name": "Tablet-Android-41",
+            "hostname": "N/A",
+            "active_services": [
+                5555
+            ],
+            "open_ports": [
+                5555
+            ],
+            "protocols": [],
+            "last_seen": "2025-10-26T09:47:02.553368",
+            "first_seen": "2025-10-26T09:47:02.553368",
+            "packet_count": 0,
+            "bytes_transferred": 0,
+            "security_score": 85,
+            "risk_level": "LOW",
+            "vendor": "Cisco Systems, Inc.",
+            "network_role": "Mobile Device",
+            "user_agents": [],
+            "dns_queries": [],
+            "dhcp_info": {},
+            "avg_ttl": 0,
+            "confidence_score": 57
+        }
+    },
+    "discovery_metadata": {
+        "pcap_file": "\"D:\\Study\\honors\\VAPT_LAB\\data\\capture.pcap\"",
+        "analysis_methods": [
+            "packet_analysis",
+            "device_fingerprinting",
+            "service_detection"
+        ],
+        "confidence_metrics": {
+            "high_confidence": 0,
+            "medium_confidence": 11,
+            "low_confidence": 2
+        }
+    }
+}
